@@ -1,0 +1,9 @@
+.env
+prompts/
+documents/
+qdrant_data/
+
+__pycache__/
+*.pyc
+venv
+
